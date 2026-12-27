@@ -31,3 +31,26 @@ sudo dnf --enablerepo=crb install -y python3.14-freethreading-tkinter
 ```bash
 python -m tkinter
 ```
+
+## create a .desktop
+
+```
+[Desktop Entry]
+Type=Application
+Name=KivyVault
+Comment=Decrypt your stored passwords
+Path=/home/hemanthbitra/kivyvault
+Exec=/usr/bin/python3.14 /home/hemanthbitra/kivyvault/main.py
+Icon=/home/hemanthbitra/.var/app/fr.arnaudmichel.launcherstudio/data/launcher_studio/icons/vault-c800080-sw2-s128.svg
+Terminal=false
+NoDisplay=false
+StartupNotify=true
+StartupWMClass=Tk
+Categories=Utility;
+```
+
+## change permission
+
+```
+chmod -R 755 /home/hemanthbitra/kivyvault
+```
